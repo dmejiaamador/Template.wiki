@@ -1,6 +1,6 @@
 Welcome to the Template wiki!
 
-You'll be making a web game using the [Phaser frame work](www.phaser.io)
+You'll be making a web game using the [Phaser frame work](https://www.phaser.io)
 
 # Getting Started
 
